@@ -1,0 +1,265 @@
+{
+  "seed_schedule": [
+    20261227,
+    20269146,
+    20277065,
+    20284984,
+    20292903,
+    20300822,
+    20308741,
+    20316660,
+    20324579,
+    20332498,
+    20340417,
+    20348336,
+    20356255,
+    20364174,
+    20372093,
+    20380012,
+    20387931,
+    20395850,
+    20403769,
+    20411688,
+    20419607,
+    20427526,
+    20435445,
+    20443364,
+    20451283,
+    20459202,
+    20467121,
+    20475040,
+    20482959,
+    20490878,
+    20498797,
+    20506716,
+    20514635,
+    20522554,
+    20530473,
+    20538392,
+    20546311,
+    20554230,
+    20562149,
+    20570068,
+    20577987,
+    20585906,
+    20593825,
+    20601744,
+    20609663,
+    20617582,
+    20625501,
+    20633420,
+    20641339,
+    20649258
+  ],
+  "grid_checks": 243,
+  "cases": [
+    {
+      "id": "Reference",
+      "opts": {
+        "buildH": 20,
+        "councilH": 3
+      }
+    },
+    {
+      "id": "2x",
+      "opts": {
+        "buildH": 10,
+        "councilH": 3
+      }
+    },
+    {
+      "id": "5x",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3
+      }
+    },
+    {
+      "id": "8 Pairs",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3,
+        "pairs": 8
+      }
+    },
+    {
+      "id": "12 Pairs",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3,
+        "pairs": 12
+      }
+    },
+    {
+      "id": "15 Pairs",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3,
+        "pairs": 15
+      }
+    },
+    {
+      "id": "2 Pairs",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3,
+        "pairs": 2
+      }
+    },
+    {
+      "id": "4 Pairs",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3,
+        "pairs": 4
+      }
+    },
+    {
+      "id": "6 Pairs",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3,
+        "pairs": 6
+      }
+    },
+    {
+      "id": "10 Pairs",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3,
+        "pairs": 10
+      }
+    },
+    {
+      "id": "Council 2h",
+      "opts": {
+        "buildH": 4,
+        "councilH": 2
+      }
+    },
+    {
+      "id": "Council 1h",
+      "opts": {
+        "buildH": 4,
+        "councilH": 1
+      }
+    },
+    {
+      "id": "12 Pairs Council 4h",
+      "opts": {
+        "buildH": 4,
+        "councilH": 4,
+        "pairs": 12
+      }
+    },
+    {
+      "id": "12 Pairs High dependencies",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3,
+        "pairs": 12,
+        "dependency": 1
+      }
+    },
+    {
+      "id": "Platform constrained",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3,
+        "platformH": 0.25
+      }
+    },
+    {
+      "id": "Harness disruption",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3,
+        "incident": 1
+      }
+    },
+    {
+      "id": "Absence disruption",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3,
+        "absence": 1
+      }
+    },
+    {
+      "id": "Dev assistance",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3,
+        "support": 1
+      }
+    },
+    {
+      "id": "Hydra PO",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3,
+        "hydra": 1
+      }
+    },
+    {
+      "id": "Cohort",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3,
+        "pool": 1
+      }
+    },
+    {
+      "id": "Shared",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3,
+        "pool": 2
+      }
+    },
+    {
+      "id": "8 Pairs cohort",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3,
+        "pairs": 8,
+        "pool": 1
+      }
+    },
+    {
+      "id": "8 Pairs shared",
+      "opts": {
+        "buildH": 4,
+        "councilH": 3,
+        "pairs": 8,
+        "pool": 2
+      }
+    },
+    {
+      "id": "8 Pairs slow dedicated",
+      "opts": {
+        "buildH": 20,
+        "councilH": 3,
+        "pairs": 8
+      }
+    },
+    {
+      "id": "8 Pairs slow cohort",
+      "opts": {
+        "buildH": 20,
+        "councilH": 3,
+        "pairs": 8,
+        "pool": 1
+      }
+    },
+    {
+      "id": "8 Pairs slow shared",
+      "opts": {
+        "buildH": 20,
+        "councilH": 3,
+        "pairs": 8,
+        "pool": 2
+      }
+    }
+  ]
+}
