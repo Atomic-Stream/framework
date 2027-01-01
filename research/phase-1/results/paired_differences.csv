@@ -1,0 +1,98 @@
+study,group,control_group,control,case,metric,n,mean,sd,p10,p90,min,max,higher,equal
+A-E,,,A,B,released12,100,-1.33,2.7963,-5.0,2.0,-9.0,5.0,25,15
+A-E,,,A,C,released12,100,0.19,3.252645,-3.0,4.0,-9.0,8.0,44,17
+A-E,,,A,D,released12,100,0.41,3.866706,-5.0,5.0,-12.0,12.0,49,9
+A-E,,,A,E,released12,100,67.6,9.405565,55.0,80.0,45.0,90.0,100,0
+Effort,,,5h fixed,5h discovery,released12,100,5.86,3.496087,1.9,11.0,-3.0,14.0,96,1
+Effort,,,5h fixed,5h shared,released12,100,-1.68,4.196872,-7.0,3.0,-10.0,12.0,36,3
+Effort,,,7h fixed,7h discovery,released12,100,1.62,2.549629,-2.0,5.0,-4.0,8.0,66,15
+Effort,,,7h fixed,7h shared,released12,100,-12.38,4.518827,-19.0,-7.0,-23.0,-1.0,0,0
+Effort,,,8h fixed,8h discovery,released12,100,0.46,1.641753,-1.1,2.0,-3.0,6.0,49,25
+Effort,,,8h fixed,8h shared,released12,100,-8.59,3.458542,-13.0,-4.0,-19.0,0.0,0,1
+Effort,,,10h fixed,10h discovery,released12,100,-0.15,1.242147,-2.0,1.0,-3.0,3.0,30,28
+Effort,,,10h fixed,10h shared,released12,100,8.52,2.966071,5.0,12.0,-1.0,14.0,99,0
+Council stress,,,Fixed,Shared,released12,100,0.19,3.252645,-3.0,4.0,-9.0,8.0,44,17
+Council stress,,,Fixed,Limit,released12,100,0.41,3.866706,-5.0,5.0,-12.0,12.0,49,9
+Council stress,,,Fixed,Extra hour,released12,100,65.21,6.268883,57.0,74.0,52.0,78.0,100,0
+Council stress,,,Fixed,Tiers,released12,100,67.6,9.405565,55.0,80.0,45.0,90.0,100,0
+Council stress,,,Fixed,Priority,released12,100,61.19,13.055975,43.0,76.0,25.0,92.0,100,0
+Council stress,,,Fixed,Flexible,released12,100,74.85,11.703729,59.9,90.0,37.0,96.0,100,0
+Council stress,,,Fixed,Flexible 3h,released12,100,88.7,7.723112,77.9,99.0,72.0,104.0,100,0
+Council stress,,,Fixed,Flexible 3h WIP3,released12,100,62.86,6.64849,54.0,71.0,49.0,78.0,100,0
+Council stress,,,Fixed,Fewer low risk,released12,100,75.25,8.105834,64.9,85.2,56.0,91.0,100,0
+Council stress,,,Fixed,Switch costs,released12,100,79.03,7.329827,68.0,88.0,60.0,91.0,100,0
+Council guide,,,Guide block,Guide priority,released12,100,-6.64,7.436628,-17.1,2.1,-25.0,10.0,16,5
+Council guide,,,Guide block,Guide flexible,released12,100,6.96,4.788285,1.9,13.0,-7.0,20.0,91,3
+Council guide,,,Guide block,Guide 3h,released12,100,15.4,6.977598,6.0,24.0,1.0,37.0,100,0
+Council guide,,,Guide block,Guide coverage,released12,100,6.98,4.822045,0.9,13.1,-3.0,20.0,90,3
+Council guide,,,Guide block,Guide coverage 3h,released12,100,15.29,7.084333,5.9,24.0,-2.0,37.0,99,0
+Council guide,,,Coverage 40%,Coverage 3h 40%,released12,100,34.93,11.701899,21.0,50.1,10.0,67.0,100,0
+Council adaptive,,,Guide coverage,Adaptive,released12,100,6.76,7.113964,-1.0,15.0,-9.0,29.0,84,5
+Council adaptive,,,Coverage 40%,Adaptive 40%,released12,100,33.14,11.956166,18.9,48.2,6.0,65.0,100,0
+Council adaptive,,,Guide coverage,Adaptive switching,released12,100,-3.25,6.659655,-11.0,4.1,-17.0,21.0,22,1
+PO,Main,Main,A,B,releases,100,18.35,3.777592,13.0,23.0,9.0,25.0,100,0
+PO,Main,Main,A,C,releases,100,9.18,4.597716,3.9,15.0,-1.0,21.0,95,4
+PO,Main,Main,A,D,releases,100,28.5,3.767216,24.0,34.0,19.0,38.0,100,0
+PO,Main,Main,A,E,releases,100,97.63,4.986153,91.0,103.0,84.0,110.0,100,0
+PO,Uncapped,Uncapped,A,B,releases,100,36.16,4.096611,31.0,41.0,23.0,45.0,100,0
+PO,Uncapped,Uncapped,A,C,releases,100,35.54,4.973506,29.9,41.1,23.0,51.0,100,0
+PO,Uncapped,Uncapped,A,D,releases,100,45.46,3.836086,40.8,50.0,34.0,52.0,100,0
+PO,Uncapped,Uncapped,A,E,releases,100,103.46,4.977566,97.0,110.0,92.0,114.0,100,0
+PO,Demand2,Demand2,A,B,releases,100,4.42,2.38336,1.0,8.0,0.0,13.0,98,2
+PO,Demand2,Demand2,A,C,releases,100,4.03,2.607119,1.0,8.0,-1.0,15.0,94,5
+PO,Demand2,Demand2,A,D,releases,100,5.23,2.364959,2.0,9.0,1.0,11.0,100,0
+PO,Demand2,Demand2,A,E,releases,100,9.45,2.952058,6.0,14.0,4.0,20.0,100,0
+PO,Hard,Hard,A,B,releases,100,0.31,0.630776,0.0,1.0,-1.0,2.0,30,66
+PO,Hard,Hard,A,C,releases,100,15.99,3.208244,11.9,20.0,8.0,23.0,100,0
+PO,Hard,Hard,A,D,releases,100,0.88,0.856113,0.0,2.0,-1.0,3.0,65,34
+PO,Hard,Hard,A,E,releases,100,5.58,1.443761,4.0,7.0,3.0,10.0,100,0
+PO,More discovery,More discovery,A,B,releases,100,31.62,4.482919,25.9,37.0,20.0,44.0,100,0
+PO,More discovery,More discovery,A,C,releases,100,27.67,5.075302,21.0,34.0,17.0,41.0,100,0
+PO,More discovery,More discovery,A,D,releases,100,27.53,3.608226,23.0,32.0,17.0,37.0,100,0
+PO,More discovery,More discovery,A,E,releases,100,104.36,6.846838,94.9,113.0,86.0,118.0,100,0
+PO,PO loss,Main,A,A,releases,100,-28.28,4.104887,-34.0,-23.0,-38.0,-20.0,0,0
+PO,Dev loss,Main,A,A,releases,100,-0.07,1.934561,-2.0,2.0,-4.0,6.0,33,27
+PO,Switch,Main,B,B,releases,100,-3.68,2.313247,-7.0,-1.0,-11.0,1.0,1,7
+PO,Switch,Main,C,C,releases,100,-9.19,3.119489,-13.0,-5.0,-17.0,-1.0,0,0
+Hydra,base,base,Pair,Equal,releases,50,-13.54,4.185544,-18.1,-8.0,-25.0,-4.0,0,0
+Hydra,base,base,Pair,PO,releases,50,14.14,3.28888,10.0,19.0,5.0,20.0,50,0
+Hydra,base,base,Pair,Hydra,releases,50,21.9,4.608112,15.9,28.0,11.0,32.0,50,0
+Hydra,no absence,no absence,Pair,Equal,releases,50,-14.74,3.281426,-19.0,-10.0,-27.0,-8.0,0,0
+Hydra,no absence,no absence,Pair,PO,releases,50,14.0,3.574285,10.0,18.1,8.0,23.0,50,0
+Hydra,no absence,no absence,Pair,Hydra,releases,50,18.26,4.775832,12.8,23.1,9.0,32.0,50,0
+Hydra,protected,protected,Pair,Equal,releases,50,-13.52,4.072005,-18.0,-8.0,-26.0,-2.0,0,0
+Hydra,protected,protected,Pair,PO,releases,50,14.06,3.99188,9.0,19.0,6.0,24.0,50,0
+Hydra,protected,protected,Pair,Hydra,releases,50,22.18,5.355485,17.0,28.1,10.0,37.0,50,0
+Hydra,limited,limited,Pair,Equal,releases,50,-6.2,3.380617,-10.0,-2.0,-15.0,0.0,0,1
+Hydra,limited,limited,Pair,PO,releases,50,4.64,2.585359,1.9,8.0,-1.0,10.0,48,0
+Hydra,limited,limited,Pair,Hydra,releases,50,9.1,3.996172,4.9,14.2,3.0,19.0,50,0
+Hydra,high friction,base,Pair,Equal,releases,50,-22.86,3.692298,-28.0,-18.9,-31.0,-15.0,0,0
+Hydra,high friction,base,Pair,PO,releases,50,6.2,3.175159,2.0,10.0,-1.0,13.0,46,3
+Hydra,high friction,base,Pair,Hydra,releases,50,10.18,3.820941,6.0,14.1,-3.0,17.0,49,0
+Hydra,backup,backup,Pair,Equal,releases,50,-16.9,4.046919,-22.0,-12.9,-28.0,-9.0,0,0
+Hydra,backup,backup,Pair,PO,releases,50,11.38,3.757387,6.9,16.0,4.0,19.0,50,0
+Hydra,backup,backup,Pair,Hydra,releases,50,16.44,4.175536,12.0,23.1,9.0,25.0,50,0
+Mini,,,Reference,2x,released,50,35.46,3.429821,31.0,39.1,26.0,42.0,50,0
+Mini,,,Reference,5x,released,50,49.6,3.843893,44.9,55.0,39.0,58.0,50,0
+Mini,,,5x,8 Pairs,released,50,60.08,5.409138,54.8,66.0,43.0,69.0,50,0
+Mini,,,5x,12 Pairs,released,50,66.46,7.838185,56.0,75.1,40.0,82.0,50,0
+Mini,,,5x,15 Pairs,released,50,66.4,6.593132,56.0,73.1,49.0,78.0,50,0
+Mini,,,5x,2 Pairs,released,50,-81.74,3.762381,-86.1,-76.9,-91.0,-73.0,0,0
+Mini,,,5x,4 Pairs,released,50,-26.12,2.600157,-29.0,-23.0,-32.0,-20.0,0,0
+Mini,,,5x,6 Pairs,released,50,24.88,2.387382,22.0,27.0,19.0,31.0,50,0
+Mini,,,5x,10 Pairs,released,50,65.66,7.198668,56.0,76.0,43.0,78.0,50,0
+Mini,,,5x,Council 2h,released,50,-6.82,3.336196,-11.0,-2.0,-14.0,0.0,0,1
+Mini,,,5x,Council 1h,released,50,-62.76,7.00309,-71.0,-54.0,-76.0,-44.0,0,0
+Mini,,,12 Pairs,12 Pairs Council 4h,released,50,4.78,6.142159,0.0,10.3,-1.0,29.0,40,6
+Mini,,,12 Pairs,12 Pairs High dependencies,released,50,-135.34,7.571725,-142.1,-125.8,-146.0,-108.0,0,0
+Mini,,,5x,Platform constrained,released,50,-53.16,11.702712,-71.1,-40.0,-84.0,-30.0,0,0
+Mini,,,5x,Harness disruption,released,50,-1.42,1.679286,-3.0,0.0,-8.0,1.0,4,10
+Mini,,,5x,Absence disruption,released,50,-3.74,1.425855,-6.0,-2.0,-8.0,0.0,0,1
+Mini,,,5x,Dev assistance,released,50,4.98,1.846011,3.0,7.0,0.0,9.0,49,1
+Mini,,,5x,Hydra PO,released,50,2.62,1.828237,0.9,5.1,0.0,6.0,45,5
+Mini,,,5x,Cohort,released,50,-0.6,0.880631,-2.0,0.1,-3.0,1.0,5,17
+Mini,,,5x,Shared,released,50,-0.66,1.171254,-2.0,1.0,-4.0,2.0,7,17
+Mini,,,8 Pairs,8 Pairs cohort,released,50,-0.38,1.712976,-3.0,2.0,-4.0,4.0,17,7
+Mini,,,8 Pairs,8 Pairs shared,released,50,-0.72,1.884848,-3.1,1.0,-5.0,3.0,12,10
+Mini,,,8 Pairs slow dedicated,8 Pairs slow cohort,released,50,-1.42,1.830468,-3.1,1.0,-6.0,2.0,7,7
+Mini,,,8 Pairs slow dedicated,8 Pairs slow shared,released,50,-3.64,2.183052,-6.0,-1.0,-9.0,1.0,1,3

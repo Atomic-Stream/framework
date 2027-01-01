@@ -1,0 +1,11 @@
+Independent raw-record checks: 9250 records, 117 configurations, 3531 metric summaries. All passed.
+Mini comparisons:
+5x 12 Pairs 66.46 56.0 75.1
+12 Pairs 12 Pairs Council 4h 4.78 0.0 10.3
+5x Dev assistance 4.98 3.0 7.0
+5x Cohort -0.6 -2.0 0.1
+5x Shared -0.66 -2.0 1.0
+8 Pairs 8 Pairs cohort -0.38 -3.0 2.0
+8 Pairs 8 Pairs shared -0.72 -3.1 1.0
+8 Pairs slow dedicated 8 Pairs slow cohort -1.42 -3.1 1.0
+8 Pairs slow dedicated 8 Pairs slow shared -3.64 -6.0 -1.0
