@@ -1,0 +1,22 @@
+{
+  "protocol": "7180d3388f09bff967715c2479f1de3cdf15b12c",
+  "base_nominal": 444,
+  "base_nominal_by_family": {
+    "H1": 18,
+    "H2": 24,
+    "H3": 81,
+    "H4": 36,
+    "H5": 45,
+    "H6": 144,
+    "H7": 96
+  },
+  "all_nominal_cells": 805,
+  "unique_configurations": 723,
+  "paired_contrasts": 962,
+  "seeds_per_configuration": 100,
+  "planned_outcome_runs": 72300,
+  "seed_first": 3101001,
+  "seed_last": 3101100,
+  "bootstrap_seed": 3101999,
+  "bootstrap_resamples": 2000
+}

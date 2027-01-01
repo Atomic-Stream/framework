@@ -1,0 +1,10 @@
+test_cells (__main__.Design.test_cells) ... ok
+test_duplicate_and_missing_seed_fail (__main__.Design.test_duplicate_and_missing_seed_fail) ... ok
+test_match_and_undefined (__main__.Design.test_match_and_undefined) ... ok
+test_reproducible_manifest (__main__.Design.test_reproducible_manifest) ... ok
+test_schema (__main__.Design.test_schema) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.134s
+
+OK

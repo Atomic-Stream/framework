@@ -1,0 +1,23 @@
+{
+  "protocol_git_blob": "7180d3388f09bff967715c2479f1de3cdf15b12c",
+  "status": "pre-outcome freeze candidate",
+  "sha256": {
+    "README.md": "ef3c6660b43d636c5d5857ba352cb23d71bebbb412fc57ee9fe40093a50721c3",
+    "analyse.py": "bbf08ad5da404d19337b7a1bd82956dd49dc551708e28e3ab448fe49c2d02dbc",
+    "audit/compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "audit/design-tests.log": "b7505934499ddc867700af9332026f6a7e6f5e59f28681548f81e124a7111941",
+    "audit/environment.txt": "0b0384427602f3cc059a1868e32b7b94cb6a55c2f23355cea3838685900744d4",
+    "audit/protocol-reference.txt": "7e310d4d8322b5a3ebd0fb0442d64c05a5d9c094eefaf7dc4bcd19dab2ac1d99",
+    "audit/unit-tests.log": "35cd75f3d3032e35f8552a1b6f25cc554a748801c182811f8aae32c2771cc9e3",
+    "design/IMPLEMENTATION-NOTES.md": "d8ba4e2dee3a279604760e48c0c4fffc77bd2d47e596d4e466af92ba577b4017",
+    "design/cells.csv": "dda1aeeb752ec60163d996acfed63eae757174b23502cfa9423647e2db3473b2",
+    "design/configurations.csv": "d7f1fd8e14e2c7e5935d4eb3aa9cbaf03d5829352ab1a6a51440203d59a0d968",
+    "design/contrasts.csv": "6e5c87d51972ca1611f9969a2b58956c843868010cfd6e2f5b5c6c1d398c50fb",
+    "design/generate_manifest.py": "d68f7c0fe730c21ace8b5b3912032b6eff7f4bcdeb2ee4d915711d25214cceca",
+    "design/manifest_summary.json": "aa51303005824f36d6d0aa7549bd53a979a012e29ba6e0279657d0aff6783dd0",
+    "design/seeds.csv": "444088f404d3e9ca19059d2aaccd83184d9501d72cdd42435d75d1b94fd21107",
+    "engine/model.cpp": "ea3f73c0598c784b2ec3f53831527a832d47194e7fe2b0e989c7a2396ec72849",
+    "run_study.py": "83c7a281b94fb8a3b38d8105ce961c6337495d5ecbc5b1496de71f88192e67d1",
+    "tests/test_design.py": "94b0e44b63ed720b91251b60e358ed4127c501977bb651d7cf0a96a2bd17ada6"
+  }
+}
