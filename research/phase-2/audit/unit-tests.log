@@ -1,0 +1,22 @@
+PASS hand-calculated Tier1 release t42, both votes t36
+PASS conservation and approvals
+PASS weekly cutoff accounting
+PASS pending overdue counted with no gate bypass
+PASS WIP keeps original arrival and sequential admission
+PASS three No-Go decisions discard without exposure
+PASS Tier2 synchronous review and two platform slots
+PASS live meeting four continuous slots
+PASS borrow not ready at charge slot 0
+PASS borrow not ready at charge slot 1
+PASS borrow not ready at charge slot 2
+PASS borrow not ready at charge slot 3
+PASS borrow not ready at charge slot 4
+PASS borrowing exact context cost
+PASS borrowing joint handover paid
+PASS double-book deliberate failure
+PASS three-day roster exact 21h/wk
+PASS overlapping handover paid by both partners
+PASS correlated leave can leave accountability uncovered
+PASS standing policy reserves 3h per voter and consumes setup slot
+PASS matched exogenous arrival draws independent of policy
+Tests passed: 21 (no Phase 2 outcome configurations or seeds run)
